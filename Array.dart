@@ -45,6 +45,12 @@ void main() {
         right--;
     }
     print('Reversed Array: $arr');
+    
+    //Summing all elements of array
+    int sum = 0; 
+    for(int val in arr) {
+        sum += val;
+    }
 }
 
 //Array Declaration
